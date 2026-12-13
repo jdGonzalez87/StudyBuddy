@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">StudyBuddy</string>
+    <string name="welcome_message">Good Evening, Jaser!</string>
+    <string name="deadline_message">Stay on top of deadlines</string>
+    <string name="pending_tasks">4 Due</string>
+    <string name="completed_tasks">7 Done</string>
+    <string name="upcoming_assignments">Upcoming Assignments</string>
+    <string name="add_assignment">Add Assignment</string>
+    <string name="search_assignments">Search Assignments</string>
+    <string name="assignment_details">Assignment Details</string>
+    <string name="assignment_name">Assignment Name</string>
+    <string name="course_name">Course Name</string>
+    <string name="due_date">Due Date</string>
+    <string name="priority">Priority</string>
+    <string name="notes">Notes</string>
+    <string name="save">Save</string>
+    <string name="complete">Complete</string>
+    <string name="delete">Delete</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="edit_assignment">Edit Assignment</string>
+    <string name="delete_assignment">Delete Assignment</string>
+</resources>
